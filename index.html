@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seeed XIAO ESP32S3 - Getting Started</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+        }
+        
+        .badges {
+            margin-top: 1rem;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: #667eea;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-right: 0.5rem;
+            text-decoration: none;
+        }
+        
+        .badge:hover {
+            background: #5568d3;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .card li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .card li:last-child {
+            border-bottom: none;
+        }
+        
+        .card a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .card a:hover {
+            text-decoration: underline;
+        }
+        
+        .quick-start {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .quick-start h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .code-block {
+            background: #f4f4f4;
+            border-left: 4px solid #667eea;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        
+        .code-block code {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+        
+        .warning strong {
+            color: #856404;
+        }
+        
+        footer {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Seeed XIAO ESP32S3</h1>
+            <p class="subtitle">Getting Started Guide for PlatformIO</p>
+            <div class="badges">
+                <a href="https://github.com" class="badge">⭐ GitHub</a>
+                <a href="https://platformio.org" class="badge">PlatformIO</a>
+                <a href="https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/" class="badge">Official Wiki</a>
+            </div>
+        </header>
+        
+        <div class="content">
+            <div class="card">
+                <h2>📚 Documentation</h2>
+                <ul>
+                    <li><a href="docs/XIAO_ESP32S3_QUICK_START.html">Quick Start Guide</a></li>
+                    <li><a href="docs/PLATFORMIO_CONFIGURATION_REFERENCE.html">PlatformIO Config</a></li>
+                    <li><a href="docs/CODE_INITIALIZATION_GUIDE.html">Code Initialization</a></li>
+                    <li><a href="docs/README.html">Documentation Index</a></li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>💡 Examples</h2>
+                <ul>
+                    <li><a href="examples/minimal/">Minimal Blink</a></li>
+                    <li><a href="examples/wifi-webserver/">WiFi Web Server</a></li>
+                    <li><a href="examples/ota/">OTA Updates</a></li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>⚡ Quick Links</h2>
+                <ul>
+                    <li><a href="https://github.com">View on GitHub</a></li>
+                    <li><a href="README.html">Main README</a></li>
+                    <li><a href="LICENSE">License (MIT)</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="quick-start">
+            <h2>⚡ Quick Start</h2>
+            <p>Get up and running in minutes:</p>
+            
+            <div class="code-block">
+                <code>
+# Clone the repository<br>
+git clone https://github.com/yourusername/xiao-esp32s3-getting-started.git<br>
+cd xiao-esp32s3-getting-started<br><br>
+# Copy minimal example<br>
+cp -r examples/minimal my-project<br><br>
+# Upload to board<br>
+pio run -e xiao_esp32s3 -t upload
+                </code>
+            </div>
+            
+            <div class="warning">
+                <strong>⚠️ Critical:</strong> The XIAO ESP32S3 requires manual boot mode entry for every upload. See the <a href="docs/XIAO_ESP32S3_QUICK_START.html">Quick Start Guide</a> for details.
+            </div>
+        </div>
+        
+        <div class="quick-start">
+            <h2>🎯 Why XIAO ESP32S3?</h2>
+            <ul style="list-style: disc; padding-left: 2rem;">
+                <li>✅ External Antenna Support (U.FL connector)</li>
+                <li>✅ Compact Size (21mm x 17.5mm)</li>
+                <li>✅ 8MB Flash (OTA, filesystem, dual partitions)</li>
+                <li>✅ 2MB PSRAM (Additional memory)</li>
+                <li>✅ USB-C Native (Built-in USB CDC)</li>
+                <li>✅ ESP32-S3 Core (Dual-core 240MHz)</li>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>Made with ❤️ for the ESP32-S3 community</p>
+            <p>
+                <a href="https://github.com">GitHub</a> | 
+                <a href="LICENSE">MIT License</a> | 
+                <a href="https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/">Official Docs</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
+

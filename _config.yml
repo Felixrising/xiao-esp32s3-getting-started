@@ -1,0 +1,24 @@
+# Jekyll configuration for GitHub Pages
+title: Seeed XIAO ESP32S3 Getting Started
+description: A comprehensive resource for getting started with the Seeed Studio XIAO ESP32S3 board using PlatformIO
+theme: minima
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+
+# GitHub Pages settings
+github: [metadata]
+
+# Exclude from processing
+exclude:
+  - .gitignore
+  - .pio/
+  - examples/
+  - references/
+  - LICENSE
+  - README.md
+
+# Include for processing
+include:
+  - docs
+
